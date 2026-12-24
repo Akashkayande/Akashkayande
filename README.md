@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-- 🎓 Final-year BCA student at K.V.N. Naik College (SPPU), Nashik, graduating in 2027
+- 🎓 Final-year BCA student at K.V.N. Naik College (SPPU), Nashik
 - ☁️ I build AWS infrastructure with Terraform and deploy containerised apps on Amazon EKS
 - 🔐 Focused on automation, DevSecOps, observability and troubleshooting
 - 🎯 Looking for **Junior DevOps, Cloud, Infrastructure or SRE** roles
