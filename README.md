@@ -30,13 +30,15 @@ I'm a **final-year Bachelor of Computer Applications (BCA) student** focused on 
 
 My hands-on work includes provisioning AWS infrastructure with **Terraform**, building CI/CD automation with **GitHub Actions and Jenkins**, deploying containerized workloads to **Amazon EKS**, implementing **GitOps with Argo CD**, integrating DevSecOps checks, and building monitoring, logging, and tracing stacks.
 
+My focus is on **scalability, reliability, security, and automation** across the delivery lifecycle.
+
 I'm currently looking for an entry-level opportunity as a **Junior DevOps Engineer, Cloud Engineer, Infrastructure Engineer, or SRE**, where I can contribute, learn from experienced engineers, and help operate reliable systems.
 
 ---
 
 ### What I Do
 
-- ☁️ **Cloud Engineering:** Design and provision AWS infrastructure using Infrastructure as Code.
+- ☁️ **Cloud Engineering:** Design and provision AWS infrastructure using Infrastructure as Code (Terraform).
 - ⚙️ **DevOps Automation:** Build automated CI/CD pipelines for application build, testing, security scanning, and deployment.
 - 🐳 **Containerization:** Package and deploy applications using Docker and Kubernetes.
 - 🔄 **GitOps:** Implement continuous delivery and progressive deployment strategies using Argo CD and Argo Rollouts.
@@ -59,7 +61,7 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
 ---
 
 <div align="center">
-  <img src="/devops.gif" width="500" alt="Animated illustration"/>
+  <img src="/devops.gif" width="1000" alt="Animated illustration"/>
 </div>
 
 ---## 🛠️ Technical Skills & Technology Stack
