@@ -1,8 +1,7 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=AKASH%20KAYANDE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=JUNIOR%20DEVOPS%20%7C%20AWS%20CLOUD%20ENGINEER&descSize=18&descAlignY=60" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Cloud+Infrastructure+%26+Automation;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS;CI%2FCD+%7C+GitOps+%7C+DevSecOps;Observability+%7C+SRE+%7C+Reliability" alt="Engineering focus" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Linux+Scripting+%26+Automation;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS;CI%2FCD+%7C+GitOps+%7C+DevSecOps;Observability+%7C+SRE+%7C+Finops+AI" alt="Engineering focus" />
 
 <br/>
 
