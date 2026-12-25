@@ -324,57 +324,55 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 ---
 
+<!-- =============== CERTIFICATIONS =============== -->
 
-<!-- ============== CERTIFICATIONS ============== -->
-
-## 🏆 Certifications & Professional Credentials
+<h2 align="center">🏆 Certifications & Credentials</h2>
 
 <p align="center">
-  <i>Cloud, Infrastructure Automation, Kubernetes & CI/CD</i>
+  <sub>Professional certifications in Cloud Computing, Infrastructure Automation, Kubernetes and CI/CD.</sub>
 </p>
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-
-### AWS Certified Solutions Architect – Associate
-
-<sub>Amazon Web Services</sub>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-
-### HashiCorp Certified: Terraform Associate
-
-<sub>HashiCorp</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-
-### Certified Kubernetes Application Developer (CKAD)
-
-<sub>CNCF</sub>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/GitHub_Actions-181717?style=for-the-badge&logo=githubactions&logoColor=white"/>
-
-### GitHub Actions Certification (GH-200)
-
-<sub>GitHub</sub>
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" width="65">☁️</td>
+    <td>
+      <strong>AWS Certified Solutions Architect – Associate</strong><br/>
+      <sub>Amazon Web Services (AWS)</sub>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/AWS-CERTIFIED-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">🏗️</td>
+    <td>
+      <strong>HashiCorp Certified: Terraform Associate</strong><br/>
+      <sub>HashiCorp</sub>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/TERRAFORM-CERTIFIED-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">☸️</td>
+    <td>
+      <strong>Certified Kubernetes Application Developer (CKAD)</strong><br/>
+      <sub>Cloud Native Computing Foundation (CNCF)</sub>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/KUBERNETES-CERTIFIED-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">⚙️</td>
+    <td>
+      <strong>GitHub Actions Certification (GH-200)</strong><br/>
+      <sub>GitHub</sub>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/GITHUB_ACTIONS-CERTIFIED-181717?style=flat-square&logo=githubactions&logoColor=white"/>
+    </td>
+  </tr>
 </table>
 
 ## 🎓 Education
