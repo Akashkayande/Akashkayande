@@ -313,6 +313,18 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 - [Scrpting Automation](https://github.com/Akashkayande/Scripting) · [AI Assisted DevOps](https://github.com/Akashkayande/AI-Assisted-DevOps)
 ---
 
+## 🚀 What I'm Currently Working On
+
+- 🔭 Building hands-on **DevOps and Cloud Engineering projects**.
+- ☁️ Exploring **AWS cloud architecture and infrastructure automation**.
+- ☸️ Improving my knowledge of **Kubernetes, container orchestration, and cloud-native deployments**.
+- 🔄 Developing **CI/CD pipelines and automated deployment workflows**.
+- 📈 Strengthening my skills in **monitoring, observability, and troubleshooting**.
+- 🐧 Practicing **Linux administration, networking, Bash, and Python automation**.
+- 🎯 Preparing for my first professional opportunity in **DevOps, Cloud Engineering, SRE, or Infrastructure Engineering**.
+
+---
+
 ## 🔐 Engineering Practices I Focus On
 
 - Reproducible infrastructure changes using Terraform and version control.
@@ -385,10 +397,39 @@ CGPA: 8.1 / 10
 
 
 ---
+## 🎯 Career Opportunities
+
+I'm actively seeking my **first professional opportunity** where I can contribute my technical skills, strengthen my engineering experience, and grow through real-world infrastructure challenges.
+
+### Roles I'm Interested In
+
+- 🚀 Junior DevOps Engineer
+- ☁️ Junior Cloud Engineer
+- 🐧 Linux System Administrator
+- ⚙️ Infrastructure Engineer
+- 📊 Junior Site Reliability Engineer (SRE)
+- 🔄 Cloud Operations / DevOps Associate
+- 🛠️ Cloud Support Engineer
+- 🔄 Automation engineer
+
+**Employment:** Open to full-time entry-level opportunities.
+
+**Location:** Across India.
+
+---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with DevOps, Cloud, Platform, Infrastructure, and SRE engineers. I'm actively seeking **Junior DevOps Engineer, Junior Cloud Engineer, Infrastructure Engineer, and entry-level SRE opportunities** across India.
+I'm interested in connecting with DevOps engineers, cloud professionals, SREs, recruiters, and engineering teams.
+
+I'm open to discussing:
+
+- DevOps and cloud engineering opportunities
+- Infrastructure automation
+- Kubernetes and cloud-native technologies
+- CI/CD engineering
+- Monitoring and observability
+- Open-source collaboration
 
 ---
 <p>
