@@ -324,6 +324,7 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 ---
 
+
 <!-- =============== CERTIFICATIONS =============== -->
 
 <h2 align="center">🏆 Certifications & Credentials</h2>
@@ -334,7 +335,7 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 <table align="center">
   <tr>
-    <td align="center" width="65">☁️</td>
+    <td align="center" width="80">☁️</td>
     <td>
       <strong>AWS Certified Solutions Architect – Associate</strong><br/>
       <sub>Amazon Web Services (AWS)</sub>
@@ -386,15 +387,16 @@ K.V.N. Naik College · Savitribai Phule Pune University (SPPU)
 ## 🤝 Let's Connect
 
 I'm interested in connecting with DevOps, Cloud, Platform, Infrastructure, and SRE engineers. I'm actively seeking **Junior DevOps Engineer, Junior Cloud Engineer, Infrastructure Engineer, and entry-level SRE opportunities** across India.
-
+---
 <p>
   <a href="https://www.linkedin.com/in/akashkayande">
     <img src="https://img.shields.io/badge/LinkedIn-Akash%20Kayande-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="mailto:akashkayande18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20a%20message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
-  </a>
-</p>
+---
+
+#### 📫 Reach me at **akashkayande18@gmail.com**
+---
+⚡ Fun fact: I am an extrovert who enjoys solving real production problems
 
 <div align="center">
 
