@@ -38,20 +38,28 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
 
 ### What I Do
 
-- ☁️ **Cloud Engineering:** Design and provision AWS infrastructure using Infrastructure as Code (Terraform).
-- ⚙️ **DevOps Automation:** Build automated CI/CD pipelines for application build, testing, security scanning, and deployment.
-- 🐳 **Containerization:** Package and deploy applications using Docker and Kubernetes.
+- ☁️ **Cloud Engineering:** Design and provision AWS infrastructure using Terraform and AWS services.
+- ⚙️ **DevOps Automation:** Build automated CI/CD pipelines for application building, testing, security scanning, and deployment.
+- 🐧 **Linux Administration:** Manage Linux environments, troubleshoot system issues, monitor processes, manage services, permissions, logs, and networking.
+- 🐍 **Python & Bash Scripting:** Develop automation scripts for repetitive operational tasks, infrastructure management, system checks, and deployment workflows.
+- 🔧 **Configuration Management:** Automate server configuration, software installation, and infrastructure management using Ansible playbooks.
+- 🐳 **Containerization:** Build, package, and deploy applications using Docker and Kubernetes.
 - 🔄 **GitOps:** Implement continuous delivery and progressive deployment strategies using Argo CD and Argo Rollouts.
 - 🔐 **DevSecOps:** Integrate security testing and policy enforcement throughout the software delivery lifecycle.
 - 📊 **Observability & SRE:** Implement monitoring, centralized logging, distributed tracing, and incident investigation.
 - 💰 **FinOps:** Develop cloud cost visibility and infrastructure optimization solutions.
+
+---
 
 ### Problems I Work On
 
 | Engineering Challenge | My Approach |
 |---|---|
 | Manual infrastructure provisioning | Terraform and Ansible automation |
-| Slow application delivery | CI/CD and GitOps |
+| Repetitive operational tasks | Python and Bash scripting |
+| Linux server issues | Linux CLI, system logs, process and service troubleshooting |
+| Inconsistent server configurations | Ansible playbooks and configuration management |
+| Slow application delivery | CI/CD and GitOps automation |
 | Deployment failures | Blue-Green deployments and automated rollback |
 | Container security risks | Trivy, Checkov, Gitleaks and Kyverno |
 | Limited system visibility | Prometheus, Grafana, Loki and OpenTelemetry |
@@ -64,7 +72,18 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
   <img src="/devops.gif" width="1000" alt="Animated illustration"/>
 </div>
 
----## 🛠️ Technical Skills & Technology Stack
+---
+
+## 🛠️ Technical Skills & Technology Stack
+
+### 🐧 Operating Systems, Networking & Scripting
+
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+</p>
 
 ### ☁️ Cloud Platform & AWS Services
 
@@ -131,14 +150,7 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
 <img src="https://img.shields.io/badge/Vault-000000?style=for-the-badge&logo=vault&logoColor=white"/>
 </p>
 
-### 🐧 Operating Systems, Networking & Scripting
 
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-</p>
 
 **Networking:** TCP/IP · DNS · HTTP/HTTPS · SSH · Subnetting · Routing · Load Balancing
 
@@ -298,7 +310,7 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 - [Jenkins Application CI](https://github.com/Akashkayande/app-code-jenkins) · [Helm & Argo CD on EKS](https://github.com/Akashkayande/helm-argocd-eks)
 - [SRE Playbooks](https://github.com/Akashkayande/SRE-Playbooks) · [Python for DevOps](https://github.com/Akashkayande/python-for-devops)
-- [SRE Playbooks](https://github.com/Akashkayande/Scripting)
+- [Scrpting Automation](https://github.com/Akashkayande/Scripting) · [AI Assisted DevOps](https://github.com/Akashkayande/AI-Assisted-DevOps)
 ---
 
 ## 🔐 Engineering Practices I Focus On
@@ -312,12 +324,58 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 ---
 
-## 🎓 Certifications
 
-- AWS Certified Solutions Architect – Associate
-- HashiCorp Certified: Terraform Associate
-- Certified Kubernetes Application Developer (CKAD)
-- GitHub Actions Certification (GH-200)
+<!-- ============== CERTIFICATIONS ============== -->
+
+## 🏆 Certifications & Professional Credentials
+
+<p align="center">
+  <i>Cloud, Infrastructure Automation, Kubernetes & CI/CD</i>
+</p>
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+
+### AWS Certified Solutions Architect – Associate
+
+<sub>Amazon Web Services</sub>
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+
+### HashiCorp Certified: Terraform Associate
+
+<sub>HashiCorp</sub>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+
+### Certified Kubernetes Application Developer (CKAD)
+
+<sub>CNCF</sub>
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/GitHub_Actions-181717?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
+### GitHub Actions Certification (GH-200)
+
+<sub>GitHub</sub>
+
+</td>
+</tr>
+</table>
 
 ## 🎓 Education
 
