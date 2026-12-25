@@ -324,21 +324,20 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 
 ---
 
-
 <!-- =============== CERTIFICATIONS =============== -->
 
-<h2 align="center">🏆 Certifications & Credentials</h2>
+<h2 align="center">🏆 Certifications & Professional Credentials</h2>
 
-<p align="center">
-  <sub>Professional certifications in Cloud Computing, Infrastructure Automation, Kubernetes and CI/CD.</sub>
-</p>
+<h3 align="center">
+  <b>Cloud Computing | Infrastructure Automation | Kubernetes | CI/CD</b>
+</h3>
 
 <table align="center">
   <tr>
-    <td align="center" width="80">☁️</td>
+    <td align="center" width="65">☁️</td>
     <td>
-      <strong>AWS Certified Solutions Architect – Associate</strong><br/>
-      <sub>Amazon Web Services (AWS)</sub>
+      <h3>AWS Certified Solutions Architect – Associate</h3>
+      Amazon Web Services (AWS)
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/AWS-CERTIFIED-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
@@ -347,8 +346,8 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
   <tr>
     <td align="center">🏗️</td>
     <td>
-      <strong>HashiCorp Certified: Terraform Associate</strong><br/>
-      <sub>HashiCorp</sub>
+      <h3>HashiCorp Certified: Terraform Associate</h3>
+      HashiCorp
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/TERRAFORM-CERTIFIED-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
@@ -357,8 +356,8 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
   <tr>
     <td align="center">☸️</td>
     <td>
-      <strong>Certified Kubernetes Application Developer (CKAD)</strong><br/>
-      <sub>Cloud Native Computing Foundation (CNCF)</sub>
+      <h3>Certified Kubernetes Application Developer (CKAD)</h3>
+      Cloud Native Computing Foundation (CNCF)
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/KUBERNETES-CERTIFIED-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
@@ -367,14 +366,15 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
   <tr>
     <td align="center">⚙️</td>
     <td>
-      <strong>GitHub Actions Certification (GH-200)</strong><br/>
-      <sub>GitHub</sub>
+      <h3>GitHub Actions Certification (GH-200)</h3>
+      GitHub
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/GITHUB_ACTIONS-CERTIFIED-181717?style=flat-square&logo=githubactions&logoColor=white"/>
     </td>
   </tr>
 </table>
+
 
 ## 🎓 Education
 
