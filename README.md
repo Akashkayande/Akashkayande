@@ -1,7 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=AKASH%20KAYANDE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=JUNIOR%20DEVOPS%20%7C%20AWS%20CLOUD%20ENGINEER&descSize=18&descAlignY=60" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Linux+%7C+Scripting+%7C+Automation;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS;CI%2FCD+%7C+GitOps+%7C+DevSecOps;Observability+%7C+SRE+%7C+Finops+%7C+AI" alt="Engineering focus" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=AKASH%20KAYANDE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=JUNIOR%20DEVOPS%20%7C%20CLOUD%20%7C%20SRE%20%7C%20DevSecOps%20%7C%20SYSTEM%20ENGINEER&descSize=18&descAlignY=60" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Linux+%7C+Scripting+%7C+Python++%7C+Ansible;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS;CI%2FCD+%7C+GitOps+%7C+DevSecOps;Observability+%7C+SRE+%7C+Finops+%7C+AI" alt="Engineering focus" />
 
 <br/>
 
@@ -28,7 +28,7 @@
 
 I'm a **final-year Bachelor of Computer Applications (BCA) student** focused on **DevOps, AWS Cloud, Infrastructure Engineering, and Site Reliability Engineering**. I enjoy turning infrastructure and deployment tasks into repeatable, secure, and observable workflows.
 
-My hands-on work includes provisioning AWS infrastructure with **Terraform**, building CI/CD automation with **GitHub Actions and Jenkins**, deploying containerized workloads to **Amazon EKS**, implementing **GitOps with Argo CD**, integrating DevSecOps checks, and building monitoring, logging, and tracing stacks.
+My hands-on work includes provisioning AWS infrastructure with **Terraform**, building CI/CD automation with **GitHub Actions and Jenkins**, deploying containerized workloads to **Kubernates**, implementing **GitOps with Argo CD**, integrating DevSecOps checks, and building monitoring, logging, and tracing stacks.
 
 My focus is on **scalability, reliability, security, and automation** across the delivery lifecycle.
 
@@ -305,13 +305,60 @@ These projects demonstrate my hands-on work across AWS infrastructure, DevSecOps
 </table>
 
 ---
+## 🔧 More Engineering Work
 
-### More Engineering Work
+Additional hands-on implementations across CI/CD automation, Linux administration, AWS operations, SRE and AI-powered DevOps.
 
-- [Jenkins Application CI](https://github.com/Akashkayande/app-code-jenkins) · [Helm & Argo CD on EKS](https://github.com/Akashkayande/helm-argocd-eks)
-- [SRE Playbooks](https://github.com/Akashkayande/SRE-Playbooks) · [Python for DevOps](https://github.com/Akashkayande/python-for-devops)
-- [Scrpting Automation](https://github.com/Akashkayande/Scripting) · [AI Assisted DevOps](https://github.com/Akashkayande/AI-Assisted-DevOps)
+### 01. Jenkins-Driven GitOps Delivery Platform for PERN on Amazon EKS
+
+Jenkins automates application builds, Trivy image scanning and publishing to Amazon ECR, then updates Helm configuration in a dedicated GitOps repository.
+
+Argo CD synchronizes deployments to EKS, with Canary releases through Argo Rollouts, Prometheus/Grafana monitoring and Velero backups to S3.
+
+**Repositories:** [Application & Jenkins CI](https://github.com/Akashkayande/app-code-jenkins) · [Helm, Argo CD & EKS](https://github.com/Akashkayande/helm-argocd-eks)
+
 ---
+
+### 02. AWS & Kubernetes SRE Incident Response Runbook Library
+
+Developed structured troubleshooting playbooks covering AWS and Kubernetes incidents across compute, networking, pods, storage, workloads, RBAC and monitoring.
+
+Includes event-first diagnostic procedures, systematic root-cause investigation and proactive infrastructure health checks.
+
+[↗ Explore SRE Playbooks](https://github.com/Akashkayande/SRE-Playbooks)
+
+---
+
+### 03. Python-Powered DevOps & AWS Automation Toolkit
+
+Built Python automation scripts for Jenkins and GitHub Actions pipeline triggering, Linux system monitoring, AWS resource provisioning and cloud cost management using Boto3.
+
+Includes automated Docker image building, ECR publishing and Kubernetes application deployment workflows on Amazon EKS.
+
+[↗ Explore Python DevOps Projects](https://github.com/Akashkayande/python-for-devops)
+
+---
+
+### 04. Linux Administration & AWS EKS Automation with Bash
+
+Developed modular Bash automation for Linux user and group management, server health monitoring, log management, threshold-based checks and email notifications.
+
+Automated cloud-native application deployment workflows covering AWS EKS configuration, ECR image publishing and Kubernetes resource deployment.
+
+[↗ Explore Bash Automation Projects](https://github.com/Akashkayande/Scripting)
+
+---
+
+### 05. AI-Powered DevOps, AIOps & Infrastructure Automation Lab
+
+Exploring AI-driven engineering solutions including Kubernetes troubleshooting, incident root-cause analysis, self-healing CI/CD, predictive monitoring, local RAG and MCP integrations.
+
+Also includes AI-assisted Terraform generation, AWS cost optimization and intelligent infrastructure operations.
+
+[↗ Explore AI-Assisted DevOps Projects](https://github.com/Akashkayande/AI-Assisted-DevOps)
+
+---
+
 
 ## 🚀 What I'm Currently Working On
 
@@ -410,7 +457,9 @@ I'm actively seeking my **first professional opportunity** where I can contribut
 - 📊 Junior Site Reliability Engineer (SRE)
 - 🔄 Cloud Operations / DevOps Associate
 - 🛠️ Cloud Support Engineer
+- ⚙️ DevSecOps Engineer
 - 🔄 Automation engineer
+- 🚀 Build and Release Engineer
 
 **Employment:** Open to full-time entry-level opportunities.
 
@@ -450,6 +499,125 @@ I'm open to discussing:
 
 
 
+
+<!-- =============== TECHNICAL SKILLS =============== -->
+
+<h2 align="center">🛠️ Technical Skills & Engineering Expertise</h2>
+
+<p align="center">
+  <i>Cloud Infrastructure • DevOps Automation • Platform Engineering • SRE • AI-powered Operations</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>☁️ Cloud & Infrastructure</h3>
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nexus_Repository-1B1C30?style=flat-square&logo=sonatype&logoColor=white"/>
+</p>
+
+<h3>🐧 Operating Systems & Networking</h3>
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/DNS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTTP%2FHTTPS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SSH-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Routing%20%26%20Subnetting-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Load_Balancing-2563EB?style=flat-square"/>
+</p>
+
+<h3>🐍 Programming & Automation</h3>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+<h3>🐳 Containers & Orchestration</h3>
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>⚙️ CI/CD & GitOps</h3>
+<p>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
+</p>
+
+<h3>🔐 DevSecOps & Security</h3>
+<p>
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square"/>
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white"/>
+<img src="https://img.shields.io/badge/Checkov-6B46C1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gitleaks-181717?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kyverno-326CE5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vault-000000?style=flat-square&logo=vault&logoColor=white"/>
+</p>
+
+<h3>📊 Monitoring, Logging & Observability</h3>
+<p>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/ELK_Stack-005571?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jaeger-60D0E4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Tempo-F46800?style=flat-square"/>
+</p>
+
+<h3>🚀 SRE, FinOps & Reliability Engineering</h3>
+<p>
+<img src="https://img.shields.io/badge/SRE-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Incident_Management-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Root_Cause_Analysis-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/FinOps-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kubecost-326CE5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Infracost-5C4EE5?style=flat-square"/>
+</p>
+
+<h3>🤖 AI-powered DevOps & AIOps</h3>
+<p>
+<img src="https://img.shields.io/badge/AI_in_DevOps-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/AIOps-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/SRE_Agents-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+</p>
+
+<h3>🤝 Collaboration & Workflow</h3>
+<p>
+<img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<p align="center">
+  <b>Building • Automating • Securing • Monitoring • Optimizing</b>
+</p>
 
 
 
