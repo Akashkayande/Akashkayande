@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=AKASH%20KAYANDE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=JUNIOR%20DEVOPS%20%7C%20CLOUD%20%7C%20SRE%20%7C%20DevSecOps%20%7C%20SYSTEM%20ENGINEER&descSize=18&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=AKASH%20KAYANDE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=JUNIOR%20DEVOPS%20%7C%20CLOUD%20%7C%20SRE%20%7C%20DevSecOps%20ENGINEER&descSize=18&descAlignY=60" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Linux+%7C+Scripting+%7C+Python++%7C+Ansible;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS;CI%2FCD+%7C+GitOps+%7C+DevSecOps;Observability+%7C+SRE+%7C+Finops+%7C+AI" alt="Engineering focus" />
 
 <br/>
@@ -11,7 +11,7 @@
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=akashkayande18%40gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via Gmail"/>
 </a>
-<a href="https://akash.github.io">
+<a href="akashkayande.github.io">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/_akash_kayande__18/">
@@ -26,9 +26,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a **final-year Bachelor of Computer Applications (BCA) student** focused on **DevOps, AWS Cloud, Infrastructure Engineering, and Site Reliability Engineering**. I enjoy turning infrastructure and deployment tasks into repeatable, secure, and observable workflows.
+Hi! I'm <b>Akash Kayande</b>, an aspiring <b>DevOps & Cloud Engineer</b> passionate about building, automating, securing, and operating reliable cloud-native infrastructure.
+focused on **DevOps, AWS Cloud, Infrastructure Engineering, and Site Reliability Engineering**. I enjoy turning infrastructure and deployment tasks into repeatable, secure, and observable workflows.
 
-My hands-on work includes provisioning AWS infrastructure with **Terraform**, building CI/CD automation with **GitHub Actions and Jenkins**, deploying containerized workloads to **Kubernates**, implementing **GitOps with Argo CD**, integrating DevSecOps checks, and building monitoring, logging, and tracing stacks.
+My hands-on work includes provisioning AWS infrastructure with **Terraform**, building CI/CD automation with **GitHub Actions and Jenkins**, deploying containerized workloads to **Kubernetes**, implementing **GitOps with Argo CD**, integrating DevSecOps checks, and building monitoring, logging, and tracing stacks.
 
 My focus is on **scalability, reliability, security, and automation** across the delivery lifecycle.
 
@@ -77,7 +78,7 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
 <h2 align="center">🛠️ Technical Skills & Engineering Expertise</h2>
 
 <p align="center">
-  <i>Cloud • DevOps • Platform • SRE • DevSecops • Automation • AI-powered Operations</i>
+  <i>Cloud • DevOps • Platform • SRE • DevSecOps • Automation • AI-powered Operations</i>
 </p>
 
 <h3>🐧 Operating Systems & Networking</h3>
@@ -173,6 +174,57 @@ I'm currently looking for an entry-level opportunity as a **Junior DevOps Engine
 </p>
 
 <hr/>
+
+---
+
+<h2 align="center">🏆 Certifications & Professional Credentials</h2>
+
+<h3 align="center">
+  <b>Cloud Computing | Infrastructure Automation | Kubernetes | CI/CD</b>
+</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="65">☁️</td>
+    <td>
+      <h3>AWS Certified Solutions Architect – Associate</h3>
+      Amazon Web Services (AWS)
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/AWS-CERTIFIED-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">🏗️</td>
+    <td>
+      <h3>HashiCorp Certified: Terraform Associate</h3>
+      HashiCorp
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/TERRAFORM-CERTIFIED-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">☸️</td>
+    <td>
+      <h3>Certified Kubernetes Application Developer (CKAD)</h3>
+      Cloud Native Computing Foundation (CNCF)
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/KUBERNETES-CERTIFIED-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">⚙️</td>
+    <td>
+      <h3>GitHub Actions Certification (GH-200)</h3>
+      GitHub
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/GITHUB_ACTIONS-CERTIFIED-181717?style=flat-square&logo=githubactions&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
 ---
 ## 🚀 Featured DevOps & Cloud Projects
@@ -379,89 +431,28 @@ Also includes AI-assisted Terraform generation, AWS cost optimization and intell
 
 ---
 
-
 ## 🚀 What I'm Currently Working On
 
 - 🔭 Building hands-on **DevOps and Cloud Engineering projects**.
-- ☁️ Exploring **AWS cloud architecture and infrastructure automation**.
-- ☸️ Improving my knowledge of **Kubernetes, container orchestration, and cloud-native deployments**.
-- 🔄 Developing **CI/CD pipelines and automated deployment workflows**.
-- 📈 Strengthening my skills in **monitoring, observability, and troubleshooting**.
-- 🐧 Practicing **Linux administration, networking, Bash, and Python automation**.
+- 🌐 Exploring Advanced Kubernetes, Platform Engineering, SRE Practices, AI-powered Infrastructure Automation
+- 📈 Strengthening my skills in **Linux administration, observability, and troubleshooting**.
 - 🎯 Preparing for my first professional opportunity in **DevOps, Cloud Engineering, SRE, or Infrastructure Engineering**.
 
 ---
 
-## 🔐 Engineering Practices I Focus On
+<h2>🎓 Education</h2>
 
-- Reproducible infrastructure changes using Terraform and version control.
-- Automated build, validation, image scanning, and deployment workflows.
-- Least-privilege IAM and secure handling of application secrets.
-- Kubernetes health checks, resource requests/limits, autoscaling, and rollout safety.
-- Metrics, logs, traces, and actionable alerts for troubleshooting.
-- Cost visibility and cleanup guidance for cloud resources.
+<p>
+  <b>🎓 Bachelor of Computer Applications (BCA)</b><br/>
+  K.V.N. Naik College, Nashik, Maharashtra - Savitribai Phule Pune University<br/>
+  2024 – 2027 | CGPA: 8.1/10
+</p>
 
----
-
-<!-- =============== CERTIFICATIONS =============== -->
-
-<h2 align="center">🏆 Certifications & Professional Credentials</h2>
-
-<h3 align="center">
-  <b>Cloud Computing | Infrastructure Automation | Kubernetes | CI/CD</b>
-</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="65">☁️</td>
-    <td>
-      <h3>AWS Certified Solutions Architect – Associate</h3>
-      Amazon Web Services (AWS)
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AWS-CERTIFIED-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">🏗️</td>
-    <td>
-      <h3>HashiCorp Certified: Terraform Associate</h3>
-      HashiCorp
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/TERRAFORM-CERTIFIED-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">☸️</td>
-    <td>
-      <h3>Certified Kubernetes Application Developer (CKAD)</h3>
-      Cloud Native Computing Foundation (CNCF)
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/KUBERNETES-CERTIFIED-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">⚙️</td>
-    <td>
-      <h3>GitHub Actions Certification (GH-200)</h3>
-      GitHub
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/GITHUB_ACTIONS-CERTIFIED-181717?style=flat-square&logo=githubactions&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
-
-## 🎓 Education
-
-**Bachelor of Computer Applications (BCA)**  
-K.V.N. Naik College · Savitribai Phule Pune University (SPPU)
-CGPA: 8.1 / 10  
-2024 – 2027 
-
+<p>
+  <b>📘 Higher Secondary Certificate (HSC – Class XII)</b><br/>
+  BYK College of Commerce, Nashik, Maharashtra<br/>
+  2024 | Percentage: 82.17%
+</p>
 
 ---
 ## 🎯 Career Opportunities
